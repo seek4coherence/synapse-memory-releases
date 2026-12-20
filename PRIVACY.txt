@@ -1,0 +1,26 @@
+Synapse Memory | Privacy notice | Business Edge Analytics LLC | v1.0.3
+
+The Windows installer stores memories, metadata, embeddings, settings, backups
+and activation state under your Windows account. Local storage is not a promise
+of encryption. Protect your account, device and backups. Uninstall preserves
+data and backups until you remove them. The manual package uses separate paths.
+
+The installer bundles a model. Manual setup downloads dependencies and model
+files from external hosts. Explorer runs on local loopback. Only connect trusted
+clients and do not expose Explorer to your network. Connected AI clients may
+send retrieved information to external providers under their own settings.
+Optional integrations you configure may involve additional processing.
+
+Checkout is handled by Gumroad. Activation sends the license key and product
+identifier to Gumroad over HTTPS. Verification evaluates purchase status locally.
+The app stores a local activation receipt, not the raw key or buyer email.
+Verification does not require uploading your memory database. Cached activation
+can work offline and cannot detect subsequent refunds or revocations offline.
+
+The seller may access order records through Gumroad for fulfillment, refunds,
+accounting and support. For order help, support, privacy requests and
+written permissions, email support@businessedgeanalytics.com.
+Never send license keys, private memories or your database with support requests.
+For local removal, disconnect clients, close the app, back up what you need,
+uninstall, then delete only the matching Data and Backups folders if desired.
+Copies sent to clients, cloud storage or external backups require separate action.
