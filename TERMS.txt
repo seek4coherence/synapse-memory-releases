@@ -1,0 +1,38 @@
+SYNAPSE MEMORY | SOFTWARE LICENSE AND LIABILITY DISCLAIMER
+Business Edge Analytics LLC | Version 1.0.3 | Revision 2
+
+READ BEFORE DOWNLOADING. By selecting "I agree" and downloading, installing or using Synapse Memory, you agree to these terms. If you do not agree, do not download, install or use the software. If acting for an organization, you represent that you can bind it. Keep a copy for your records.
+
+1. Ownership and limited permission
+Business Edge Analytics LLC (the Company) owns its original Synapse Memory code, documentation, designs and branding. The software is licensed, not sold. The Company reserves all rights it has not expressly granted. You retain your rights in your own data. Third-party components remain subject to their respective licenses, which control for those components.
+
+The Company grants you a limited, nonexclusive, nontransferable license to install and run this individual edition for lawful personal use only. You may make the copies necessary to install and run it and keep a reasonable backup. Free allows 50 active memories shared across all projects per database, without a time limit. Unlimited removes that quota, subject to system and storage limits. The US $30 one-time Unlimited license covers the current version of Synapse Memory for personal use only. Business Edge Analytics LLC may provide occasional updates for personal use but does not promise future updates. Commercial users and organizations should contact support@businessedgeanalytics.com for a customized solution before purchasing any individual licenses.
+
+No refunds
+
+Synapse Memory offers a free version with up to 50 active memories and no time restriction, allowing you to evaluate its functionality, compatibility, and suitability before purchasing.
+
+Due to the digital nature of this product and the availability of the free version, all license purchases are final and non-refundable, including purchases resulting from a change of mind, accidental purchase, or compatibility issues.
+
+We strongly encourage you to test the free version before purchasing an Unlimited license.
+
+By completing your purchase, you acknowledge and agree to this refund policy, except where otherwise required by applicable law or Gumroad's policies.
+
+2. Restrictions and enforcement
+Except as expressly authorized above or required by applicable law or third-party licenses, you must obtain prior written approval from Business Edge Analytics LLC before selling, reselling, sublicensing, renting, reproducing, modifying, adapting, translating, creating derivative works from, redistributing, publishing, hosting for others or otherwise commercially exploiting the software or any portion of it. Do not share or resell license keys, bypass license controls, remove proprietary notices or misrepresent ownership. These restrictions do not limit nonwaivable rights.
+
+The Company may terminate permission for a material violation, subject to any required notice and cure rights. Upon termination stop using and remove Company software and copies, preserving your own data. The Company may pursue all remedies available under applicable law, including injunctions, damages and recovery of fees and costs where authorized, and may refer suspected unlawful conduct to appropriate authorities.
+
+3. Your responsibility and assumption of risk
+You control installation, AI client permissions, network exposure, storage and backups. Use only information you are authorized to process. Protect your device and keys. Keep secure, independent backups and test restoration before relying on the software or installing updates. AI tools may retrieve, disclose, alter or delete records and can generate incorrect or incomplete results. Independently verify important information. Do not rely on this software for safety-critical decisions, emergency use or as your sole record of important information. To the fullest extent permitted by law you voluntarily assume the risks of downloading, installing, updating, connecting, using and removing the software.
+
+4. DISCLAIMER OF WARRANTIES
+TO THE MAXIMUM EXTENT PERMITTED BY LAW THE SOFTWARE AND DOCUMENTATION ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT EXPRESS, IMPLIED OR STATUTORY WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY AND NON-INFRINGEMENT. NO GUARANTEE IS MADE OF UNINTERRUPTED, SECURE OR ERROR-FREE OPERATION, COMPATIBILITY, RECOVERY OF DATA OR ANY PARTICULAR AI RESULT.
+
+5. RELEASE AND LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, YOU RELEASE AND AGREE NOT TO HOLD BUSINESS EDGE ANALYTICS LLC OR ITS MEMBERS, OWNERS, MANAGERS, OFFICERS, EMPLOYEES, CONTRACTORS OR AGENTS LIABLE FOR LOSSES OR DAMAGES ARISING FROM DOWNLOAD, INSTALLATION, USE, INABILITY TO USE, UPDATES, REMOVAL OR THIRD-PARTY INTEGRATIONS, INCLUDING CLAIMS BASED ON THEIR OWN ORDINARY NEGLIGENCE. THIS INCLUDES DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY AND PUNITIVE DAMAGES, LOSS OR CORRUPTION OF DATA, UNAUTHORIZED ACCESS, PRIVACY INCIDENTS, LOST REVENUE OR PROFITS, BUSINESS INTERRUPTION AND RECOVERY COSTS, EVEN IF ADVISED OF THE POSSIBILITY.
+
+WHERE A TOTAL EXCLUSION IS NOT PERMITTED BUT A CAP IS LAWFUL, THE COMBINED AGGREGATE LIABILITY OF ALL PROTECTED PARTIES FOR ALL CLAIMS IS LIMITED TO THE GREATER OF US $30 OR THE AMOUNT YOU PAID FOR THIS SOFTWARE. THESE LIMITS APPLY TO CONTRACT, TORT AND OTHER CLAIMS TO THE EXTENT PERMITTED BY LAW.
+
+6. Mandatory rights and interpretation
+Nothing excludes fraud, willful misconduct, gross negligence or any liability that cannot legally be excluded, including nonwaivable rights concerning injury, death, consumer remedies, warranties or refunds. Mandatory local protections prevail. If a provision is unenforceable, the remainder continues to the extent lawful. Protected parties are intended beneficiaries of the protections above. Ownership, restrictions and liability provisions survive termination where applicable. For support, privacy requests and written permissions, contact Business Edge Analytics LLC at support@businessedgeanalytics.com.
